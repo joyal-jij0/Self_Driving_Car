@@ -59,11 +59,11 @@ SELF_DRIVING_CAR/
 - Clone the project
 
     ```bash
-
+    git clone https://github.com/joyal-jij0/Self_Driving_Car.git
     ```
     or
     ```bash
-
+    git clone git@github.com:joyal-jij0/Self_Driving_Car.git
     ```
 
 
@@ -93,7 +93,7 @@ SELF_DRIVING_CAR/
     ```bash
     cd saved_models
     ```
-    - Download the PreTrained models and model weights from [Drive Link](https://drive.google.com/drive/folders/1DoqE9ZykFXq8HYu9mghvkIn8PWeBSBFJ?usp=drive_link)
+    - Download the PreTrained models and model weights from [Drive Link](https://drive.google.com/drive/folders/1QmPjl6u6VPkBcrTdb92FhRZmQJlpfSAw)
     - Paste the downloaded weights in the corresponding directories.
 
 - Go back to the parent directory using 
